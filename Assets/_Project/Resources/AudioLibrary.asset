@@ -1,0 +1,385 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9541398adf060994c832c2710b0c974c, type: 3}
+  m_Name: AudioLibrary
+  m_EditorClassIdentifier: Riddler.Runtime::Riddler.Audio.AudioLibrary
+  music:
+  - name: music_grief
+    clip: {fileID: 0}
+    volume: 1
+  - name: music_suspense
+    clip: {fileID: 0}
+    volume: 1
+  - name: music_ending
+    clip: {fileID: 0}
+    volume: 1
+  - name: joker_card_theme
+    clip: {fileID: 0}
+    volume: 1
+  effects:
+  - name: knock
+    clip: {fileID: 0}
+    volume: 1
+  - name: explosion
+    clip: {fileID: 0}
+    volume: 1
+  - name: footstep
+    clip: {fileID: 0}
+    volume: 1
+  - name: click
+    clip: {fileID: 0}
+    volume: 1
+  - name: success
+    clip: {fileID: 0}
+    volume: 1
+  - name: error
+    clip: {fileID: 0}
+    volume: 1
+  - name: door
+    clip: {fileID: 0}
+    volume: 1
+  - name: horn
+    clip: {fileID: 0}
+    volume: 1
+  - name: glass
+    clip: {fileID: 0}
+    volume: 1
+  - name: typing
+    clip: {fileID: 0}
+    volume: 1
+  - name: notify
+    clip: {fileID: 0}
+    volume: 1
+  - name: heartbeat
+    clip: {fileID: 0}
+    volume: 1
+  - name: bag
+    clip: {fileID: 0}
+    volume: 1
+  - name: whoosh
+    clip: {fileID: 0}
+    volume: 1
+  - name: breath
+    clip: {fileID: 0}
+    volume: 1
+  - name: applause
+    clip: {fileID: 0}
+    volume: 1
+  - name: alarm
+    clip: {fileID: 0}
+    volume: 1
+  - name: engine
+    clip: {fileID: 0}
+    volume: 1
+  - name: cell_door
+    clip: {fileID: 0}
+    volume: 1
+  ambience:
+  - name: rain
+    clip: {fileID: 0}
+    volume: 1
+  - name: traffic
+    clip: {fileID: 0}
+    volume: 1
+  - name: siren
+    clip: {fileID: 0}
+    volume: 1
+  voices:
+  - name: CF_D01   ARSALAN
+    lineId: CF_D01
+    line: Look at me.
+    clip: {fileID: 0}
+  - name: CF_D02   ARSALAN
+    lineId: CF_D02
+    line: Twenty riddles. A dead President. Innocent people. Why did you do all of
+      this?
+    clip: {fileID: 0}
+  - name: CF_D03   ARSALAN
+    lineId: CF_D03
+    line: How do you know about my daughter?
+    clip: {fileID: 0}
+  - name: CF_D04   ARSALAN
+    lineId: CF_D04
+    line: WHY? WHY? WHYYYY?
+    clip: {fileID: 0}
+  - name: CF_D05   ARSALAN
+    lineId: CF_D05
+    line: What did you do?!
+    clip: {fileID: 0}
+  - name: CF_D06   ARSALAN
+    lineId: CF_D06
+    line: The traffic control room.
+    clip: {fileID: 0}
+  - name: CF_R01   THE RIDDLER
+    lineId: CF_R01
+    line: Why... Every good riddle begins with why, Detective.
+    clip: {fileID: 0}
+  - name: CF_R02   THE RIDDLER
+    lineId: CF_R02
+    line: I had a son. Ali. He was five years old, and he loved puzzles. Every night
+      he made me hide his toys and leave him little clues.
+    clip: {fileID: 0}
+  - name: CF_R03   THE RIDDLER
+    lineId: CF_R03
+    line: There was a protest outside the Press Club. I took him with me. I wanted
+      him to see what courage looks like.
+    clip: {fileID: 0}
+  - name: CF_R04   THE RIDDLER
+    lineId: CF_R04
+    line: The police opened fire. They called it crowd control. My son was five!
+      Nobody was charged. The file was closed in a week!
+    clip: {fileID: 0}
+  - name: CF_R05   THE RIDDLER
+    lineId: CF_R05
+    line: The system took everything from me. So I built my son one last game. Twenty
+      riddles. One for every question nobody would answer.
+    clip: {fileID: 0}
+  - name: CF_R06   THE RIDDLER
+    lineId: CF_R06
+    line: You are the Batman of this story, and I am your enemy. We both lost everything.
+      You lost your daughter. I lost my entire world.
+    clip: {fileID: 0}
+  - name: CF_R07   THE RIDDLER
+    lineId: CF_R07
+    line: I chose you, Detective. Every clue, every street, every door you walked
+      through. I was watching you from the very beginning. The whole investigation
+      was built to bring you here. To me.
+    clip: {fileID: 0}
+  - name: CF_R08   THE RIDDLER
+    lineId: CF_R08
+    line: Ha... ha ha ha... HA HA HA HA HA HA!
+    clip: {fileID: 0}
+  - name: CF_R09   THE RIDDLER
+    lineId: CF_R09
+    line: The President was mine. And that was only the first. The system took my
+      son. Tonight, this city learns what that feels like.
+    clip: {fileID: 0}
+  - name: CF_R10   THE RIDDLER
+    lineId: CF_R10
+    line: But you finished my son's game, Detective. So I will give you one last
+      riddle. As a thank you.
+    clip: {fileID: 0}
+  - name: CF_R11   THE RIDDLER
+    lineId: CF_R11
+    line: I have no voice, yet every street obeys me. I have no eyes, yet I watch
+      every light turn red. You have already stood inside me once. Where am I?
+    clip: {fileID: 0}
+  - name: GM_D01   ARSALAN
+    lineId: GM_D01
+    line: Hania... one more case. For you.
+    clip: {fileID: 0}
+  - name: GM_D02   ARSALAN
+    lineId: GM_D02
+    line: He isn't hiding from me. He's leading me somewhere.
+    clip: {fileID: 0}
+  - name: GM_R01   THE RIDDLER
+    lineId: GM_R01
+    line: Good evening, Detective. A President falls, and the city asks who. You
+      should be asking where. My first question is hidden inside a photograph. Look
+      closer than you ever looked at your own life.
+    clip: {fileID: 0}
+  - name: GM_R02   THE RIDDLER
+    lineId: GM_R02
+    line: You found my little letter. Every word in it has been shifted, Detective.
+      Just like the truth.
+    clip: {fileID: 0}
+  - name: JK_D01   ARSALAN
+    lineId: JK_D01
+    line: I'll deal with him too.
+    clip: {fileID: 0}
+  - name: JK_D02   ARSALAN
+    lineId: JK_D02
+    line: And you will never have to.
+    clip: {fileID: 0}
+  - name: JK_W01   DIRECTOR MALIK
+    lineId: JK_W01
+    line: Someone like you is moving around this city. Wherever he goes, he leaves
+      something behind.
+    clip: {fileID: 0}
+  - name: JK_W02   DIRECTOR MALIK
+    lineId: JK_W02
+    line: I never said thank you.
+    clip: {fileID: 0}
+  - name: 'JK_X01   '
+    lineId: JK_X01
+    line: Heh heh heh... ha ha ha ha ha... ha ha ha.
+    clip: {fileID: 0}
+  - name: OP_D01   ARSALAN
+    lineId: OP_D01
+    line: Then you should have closed it on your way out.
+    clip: {fileID: 0}
+  - name: OP_D02   ARSALAN
+    lineId: OP_D02
+    line: Then the city has enough men to lock it down. It doesn't need me.
+    clip: {fileID: 0}
+  - name: OP_D03   ARSALAN
+    lineId: OP_D03
+    line: I'm done, Bilal. I gave that uniform eleven years. It gave me a funeral.
+    clip: {fileID: 0}
+  - name: OP_D04   ARSALAN
+    lineId: OP_D04
+    line: I have already lost everything. There is nothing left for me to protect.
+    clip: {fileID: 0}
+  - name: OP_D05   ARSALAN
+    lineId: OP_D05
+    line: And I will not serve a system that could not protect one little girl.
+    clip: {fileID: 0}
+  - name: OP_O01   BILAL
+    lineId: OP_O01
+    line: Sir? I'm sorry to come so late. The door was open.
+    clip: {fileID: 0}
+  - name: OP_O02   BILAL
+    lineId: OP_O02
+    line: Sir... the President is dead.
+    clip: {fileID: 0}
+  - name: OP_O03   BILAL
+    lineId: OP_O03
+    line: Shot an hour ago, at the Governor House reception. The whole city is under
+      lockdown.
+    clip: {fileID: 0}
+  - name: OP_O04   BILAL
+    lineId: OP_O04
+    line: The I.G. asked for you by name. Twenty minutes after the shot, someone
+      sent headquarters a message. He calls himself the Riddler.
+    clip: {fileID: 0}
+  - name: OP_O05   BILAL
+    lineId: OP_O05
+    line: It was addressed to you, sir.
+    clip: {fileID: 0}
+  - name: OP_O06   BILAL
+    lineId: OP_O06
+    line: Sir, please...
+    clip: {fileID: 0}
+  - name: OP_O07   BILAL
+    lineId: OP_O07
+    line: Then don't do it for the system.
+    clip: {fileID: 0}
+  - name: OP_O08   BILAL
+    lineId: OP_O08
+    line: At least fight for your daughter. Make sure another father never has to
+      lose his little girl the way you lost yours.
+    clip: {fileID: 0}
+  - name: FN_D01   ARSALAN
+    lineId: FN_D01
+    line: Three locks. Ten minutes. Come on.
+    clip: {fileID: 0}
+  - name: FN_D02   ARSALAN
+    lineId: FN_D02
+    line: It's over, Hania. I kept my promise.
+    clip: {fileID: 0}
+  - name: FN_D03   ARSALAN
+    lineId: FN_D03
+    line: It's over. Your game is finished.
+    clip: {fileID: 0}
+  - name: FN_D04   ARSALAN
+    lineId: FN_D04
+    line: Who?
+    clip: {fileID: 0}
+  - name: FN_D05   ARSALAN
+    lineId: FN_D05
+    line: Hania... I'm sorry.
+    clip: {fileID: 0}
+  - name: FN_O01   BILAL
+    lineId: FN_O01
+    line: Move. You'll have all the time in the world for riddles in here.
+    clip: {fileID: 0}
+  - name: FN_O02   BILAL
+    lineId: FN_O02
+    line: Karachi! This is the man who brought you through the night!
+    clip: {fileID: 0}
+  - name: FN_O03   BILAL
+    lineId: FN_O03
+    line: God forgive us...
+    clip: {fileID: 0}
+  - name: FN_R01   THE RIDDLER
+    lineId: FN_R01
+    line: Ten minutes, Detective. Every three seconds, another piece of this city
+      pays for its silence. Ride.
+    clip: {fileID: 0}
+  - name: FN_R02   THE RIDDLER
+    lineId: FN_R02
+    line: Tick, tock, Detective. The city is counting with me.
+    clip: {fileID: 0}
+  - name: FN_R03   THE RIDDLER
+    lineId: FN_R03
+    line: Faster, Detective! Karachi can't hold its breath forever!
+    clip: {fileID: 0}
+  - name: FN_R04   THE RIDDLER
+    lineId: FN_R04
+    line: No... no, no, no. It can't be. It can't be!
+    clip: {fileID: 0}
+  - name: FN_R05   THE RIDDLER
+    lineId: FN_R05
+    line: I lost, Detective. But he won't.
+    clip: {fileID: 0}
+  - name: FN_R06   THE RIDDLER
+    lineId: FN_R06
+    line: I've freed a maniac.
+    clip: {fileID: 0}
+  - name: FN_R07   THE RIDDLER
+    lineId: FN_R07
+    line: Ali! Look, Ali! We won! We won! Ha ha ha ha!
+    clip: {fileID: 0}
+  - name: JK_D03   ARSALAN
+    lineId: JK_D03
+    line: I'm sure none of it was good.
+    clip: {fileID: 0}
+  - name: JK_D04   ARSALAN
+    lineId: JK_D04
+    line: And which half are you, Director?
+    clip: {fileID: 0}
+  - name: JK_D05   ARSALAN
+    lineId: JK_D05
+    line: I didn't do it for this building.
+    clip: {fileID: 0}
+  - name: JK_D06   ARSALAN
+    lineId: JK_D06
+    line: She would have been nine this year.
+    clip: {fileID: 0}
+  - name: JK_D07   ARSALAN
+    lineId: JK_D07
+    line: Then why am I here?
+    clip: {fileID: 0}
+  - name: JK_W03   DIRECTOR MALIK
+    lineId: JK_W03
+    line: We've heard a lot about your antics, Detective.
+    clip: {fileID: 0}
+  - name: JK_W04   DIRECTOR MALIK
+    lineId: JK_W04
+    line: You broke into a sealed evidence room. You went through the city's traffic
+      grid without a warrant. You walked onto that rooftop alone, against direct
+      orders.
+    clip: {fileID: 0}
+  - name: JK_W05   DIRECTOR MALIK
+    lineId: JK_W05
+    line: Half of headquarters wants your badge. The other half wants to buy you
+      dinner.
+    clip: {fileID: 0}
+  - name: JK_W06   DIRECTOR MALIK
+    lineId: JK_W06
+    line: The half that read your file. Twenty riddles in four nights. Nobody else
+      in this building could have done that.
+    clip: {fileID: 0}
+  - name: JK_W07   DIRECTOR MALIK
+    lineId: JK_W07
+    line: I know. You did it for Hania.
+    clip: {fileID: 0}
+  - name: JK_W08   DIRECTOR MALIK
+    lineId: JK_W08
+    line: I'm sorry. The Riddler's game is over. But this city never stops asking
+      questions.
+    clip: {fileID: 0}
+  - name: JK_W09   DIRECTOR MALIK
+    lineId: JK_W09
+    line: Because last night, somebody left something in my bag. And I can't explain
+      it.
+    clip: {fileID: 0}

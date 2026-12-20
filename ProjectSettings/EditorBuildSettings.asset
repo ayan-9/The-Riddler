@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/_Project/Scenes/MainMenu.unity
+    guid: 9d1810645cbe7644fad2da5354354f1e
+  - enabled: 1
+    path: Assets/_Project/Scenes/Prologue.unity
+    guid: 1f382dddabc90d44fb9959e097df363b
+  - enabled: 1
+    path: Assets/_Project/Scenes/Confrontation.unity
+    guid: 28ed57ab0c3fb314191ff2a385d78443
+  - enabled: 1
+    path: Assets/_Project/Scenes/Finale.unity
+    guid: 8b9c20b98a64ce0408913f4ad197f0cc
+  - enabled: 1
+    path: Assets/_Project/Scenes/JokerEnding.unity
+    guid: 95e15125a65819542a51191be85e60f4
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  m_UseUCBPForAssetBundles: 0

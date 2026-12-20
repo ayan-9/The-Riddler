@@ -1,0 +1,978 @@
+{
+  "voices": [
+    {
+      "character": "Detective",
+      "ttsVoice": "Microsoft George",
+      "ttsRate": 0,
+      "unityPitch": 1.0
+    },
+    {
+      "character": "PoliceOfficer",
+      "ttsVoice": "Microsoft Mark",
+      "ttsRate": 0,
+      "unityPitch": 1.0
+    },
+    {
+      "character": "Riddler",
+      "ttsVoice": "Microsoft David",
+      "ttsRate": 0,
+      "unityPitch": 1.0
+    },
+    {
+      "character": "FemaleOfficer",
+      "ttsVoice": "Microsoft Susan",
+      "ttsRate": 0,
+      "unityPitch": 1.0
+    },
+    {
+      "character": "Joker",
+      "ttsVoice": "Microsoft David",
+      "ttsRate": 0,
+      "unityPitch": 1.0
+    },
+    {
+      "character": "Shopkeeper",
+      "ttsVoice": "Microsoft David",
+      "ttsRate": 0,
+      "unityPitch": 1.0
+    },
+    {
+      "character": "ShopkeeperF",
+      "ttsVoice": "Microsoft Hazel",
+      "ttsRate": 0,
+      "unityPitch": 1.0
+    },
+    {
+      "character": "Witness",
+      "ttsVoice": "Microsoft Mark",
+      "ttsRate": 0,
+      "unityPitch": 1.0
+    },
+    {
+      "character": "WitnessF",
+      "ttsVoice": "Microsoft Zira",
+      "ttsRate": 0,
+      "unityPitch": 1.0
+    }
+  ],
+  "lines": [
+    {
+      "id": "OP_O01",
+      "scene": "Opening",
+      "character": "PoliceOfficer",
+      "expression": "Sad",
+      "gesture": "None",
+      "pauseAfter": 0.6,
+      "text": "Sir? I'm sorry to come so late. The door was open."
+    },
+    {
+      "id": "OP_D01",
+      "scene": "Opening",
+      "character": "Detective",
+      "expression": "Tired",
+      "gesture": "HeadDown",
+      "pauseAfter": 1.4,
+      "text": "Then you should have closed it on your way out."
+    },
+    {
+      "id": "OP_O02",
+      "scene": "Opening",
+      "character": "PoliceOfficer",
+      "expression": "Sad",
+      "gesture": "None",
+      "pauseAfter": 2.2,
+      "text": "Sir... the President is dead."
+    },
+    {
+      "id": "OP_O03",
+      "scene": "Opening",
+      "character": "PoliceOfficer",
+      "expression": "Neutral",
+      "gesture": "Explain",
+      "pauseAfter": 0.8,
+      "text": "Shot an hour ago, at the Governor House reception. The whole city is under lockdown."
+    },
+    {
+      "id": "OP_D02",
+      "scene": "Opening",
+      "character": "Detective",
+      "expression": "Tired",
+      "gesture": "None",
+      "pauseAfter": 0.9,
+      "text": "Then the city has enough men to lock it down. It doesn't need me."
+    },
+    {
+      "id": "OP_O04",
+      "scene": "Opening",
+      "character": "PoliceOfficer",
+      "expression": "Neutral",
+      "gesture": "Explain",
+      "pauseAfter": 0.5,
+      "text": "The I.G. asked for you by name. Twenty minutes after the shot, someone sent headquarters a message. He calls himself the Riddler."
+    },
+    {
+      "id": "OP_O05",
+      "scene": "Opening",
+      "character": "PoliceOfficer",
+      "expression": "Shocked",
+      "gesture": "None",
+      "pauseAfter": 1.2,
+      "text": "It was addressed to you, sir."
+    },
+    {
+      "id": "OP_D03",
+      "scene": "Opening",
+      "character": "Detective",
+      "expression": "Angry",
+      "gesture": "FistsClenched",
+      "pauseAfter": 0.7,
+      "text": "I'm done, Bilal. I gave that uniform eleven years. It gave me a funeral."
+    },
+    {
+      "id": "OP_O06",
+      "scene": "Opening",
+      "character": "PoliceOfficer",
+      "expression": "Sad",
+      "gesture": "PalmOut",
+      "pauseAfter": 0.3,
+      "text": "Sir, please..."
+    },
+    {
+      "id": "OP_D04",
+      "scene": "Opening",
+      "character": "Detective",
+      "expression": "Grief",
+      "gesture": "HeadDown",
+      "pauseAfter": 0.6,
+      "text": "I have already lost everything. There is nothing left for me to protect."
+    },
+    {
+      "id": "OP_D05",
+      "scene": "Opening",
+      "character": "Detective",
+      "expression": "Angry",
+      "gesture": "None",
+      "pauseAfter": 2.4,
+      "text": "And I will not serve a system that could not protect one little girl."
+    },
+    {
+      "id": "OP_O07",
+      "scene": "Opening",
+      "character": "PoliceOfficer",
+      "expression": "Sad",
+      "gesture": "HandOnChest",
+      "pauseAfter": 1.0,
+      "text": "Then don't do it for the system."
+    },
+    {
+      "id": "OP_O08",
+      "scene": "Opening",
+      "character": "PoliceOfficer",
+      "expression": "Sad",
+      "gesture": "Explain",
+      "pauseAfter": 0.5,
+      "text": "At least fight for your daughter. Make sure another father never has to lose his little girl the way you lost yours."
+    },
+    {
+      "id": "GM_D01",
+      "scene": "Prologue",
+      "character": "Detective",
+      "expression": "Sad",
+      "gesture": "None",
+      "pauseAfter": 0.3,
+      "text": "Hania... one more case. For you."
+    },
+    {
+      "id": "GM_R01",
+      "scene": "Prologue",
+      "character": "Riddler",
+      "expression": "Smirk",
+      "gesture": "None",
+      "pauseAfter": 0.3,
+      "text": "Good evening, Detective. A President falls, and the city asks who. You should be asking where. My first question is hidden inside a photograph. Look closer than you ever looked at your own life."
+    },
+    {
+      "id": "GM_R02",
+      "scene": "Prologue",
+      "character": "Riddler",
+      "expression": "Smirk",
+      "gesture": "None",
+      "pauseAfter": 0.3,
+      "text": "You found my little letter. Every word in it has been shifted, Detective. Just like the truth."
+    },
+    {
+      "id": "GM_D02",
+      "scene": "Prologue",
+      "character": "Detective",
+      "expression": "Determined",
+      "gesture": "None",
+      "pauseAfter": 0.3,
+      "text": "He isn't hiding from me. He's leading me somewhere."
+    },
+    {
+      "id": "CF_D01",
+      "scene": "Confrontation",
+      "character": "Detective",
+      "expression": "Rage",
+      "gesture": "FistsClenched",
+      "pauseAfter": 0.6,
+      "text": "Look at me."
+    },
+    {
+      "id": "CF_D02",
+      "scene": "Confrontation",
+      "character": "Detective",
+      "expression": "Rage",
+      "gesture": "Point",
+      "pauseAfter": 1.0,
+      "text": "Twenty riddles. A dead President. Innocent people. Why did you do all of this?"
+    },
+    {
+      "id": "CF_R01",
+      "scene": "Confrontation",
+      "character": "Riddler",
+      "expression": "Smirk",
+      "gesture": "Restrained",
+      "pauseAfter": 1.2,
+      "text": "Why... Every good riddle begins with why, Detective."
+    },
+    {
+      "id": "CF_R02",
+      "scene": "Confrontation",
+      "character": "Riddler",
+      "expression": "Sad",
+      "gesture": "Restrained",
+      "pauseAfter": 0.9,
+      "text": "I had a son. Ali. He was five years old, and he loved puzzles. Every night he made me hide his toys and leave him little clues."
+    },
+    {
+      "id": "CF_R03",
+      "scene": "Confrontation",
+      "character": "Riddler",
+      "expression": "Sad",
+      "gesture": "Restrained",
+      "pauseAfter": 0.7,
+      "text": "There was a protest outside the Press Club. I took him with me. I wanted him to see what courage looks like."
+    },
+    {
+      "id": "CF_R04",
+      "scene": "Confrontation",
+      "character": "Riddler",
+      "expression": "Rage",
+      "gesture": "Restrained",
+      "pauseAfter": 1.0,
+      "text": "The police opened fire. They called it crowd control. My son was five! Nobody was charged. The file was closed in a week!"
+    },
+    {
+      "id": "CF_R05",
+      "scene": "Confrontation",
+      "character": "Riddler",
+      "expression": "Grief",
+      "gesture": "Restrained",
+      "pauseAfter": 1.0,
+      "text": "The system took everything from me. So I built my son one last game. Twenty riddles. One for every question nobody would answer."
+    },
+    {
+      "id": "CF_R06",
+      "scene": "Confrontation",
+      "character": "Riddler",
+      "expression": "Manic",
+      "gesture": "Restrained",
+      "pauseAfter": 1.4,
+      "text": "You are the Batman of this story, and I am your enemy. We both lost everything. You lost your daughter. I lost my entire world."
+    },
+    {
+      "id": "CF_D03",
+      "scene": "Confrontation",
+      "character": "Detective",
+      "expression": "Shocked",
+      "gesture": "None",
+      "pauseAfter": 0.5,
+      "text": "How do you know about my daughter?"
+    },
+    {
+      "id": "CF_R07",
+      "scene": "Confrontation",
+      "character": "Riddler",
+      "expression": "Smirk",
+      "gesture": "Restrained",
+      "pauseAfter": 1.0,
+      "text": "I chose you, Detective. Every clue, every street, every door you walked through. I was watching you from the very beginning. The whole investigation was built to bring you here. To me."
+    },
+    {
+      "id": "CF_D04",
+      "scene": "Confrontation",
+      "character": "Detective",
+      "expression": "Rage",
+      "gesture": "FistsClenched",
+      "pauseAfter": 0.2,
+      "text": "WHY? WHY? WHYYYY?"
+    },
+    {
+      "id": "CF_R08",
+      "scene": "Confrontation",
+      "character": "Riddler",
+      "expression": "Manic",
+      "gesture": "Laugh",
+      "pauseAfter": 0.0,
+      "text": "Ha... ha ha ha... HA HA HA HA HA HA!"
+    },
+    {
+      "id": "CF_D05",
+      "scene": "Confrontation",
+      "character": "Detective",
+      "expression": "Shocked",
+      "gesture": "None",
+      "pauseAfter": 0.6,
+      "text": "What did you do?!"
+    },
+    {
+      "id": "CF_R09",
+      "scene": "Confrontation",
+      "character": "Riddler",
+      "expression": "Manic",
+      "gesture": "Restrained",
+      "pauseAfter": 1.0,
+      "text": "The President was mine. And that was only the first. The system took my son. Tonight, this city learns what that feels like."
+    },
+    {
+      "id": "CF_R10",
+      "scene": "Confrontation",
+      "character": "Riddler",
+      "expression": "Smirk",
+      "gesture": "Restrained",
+      "pauseAfter": 0.8,
+      "text": "But you finished my son's game, Detective. So I will give you one last riddle. As a thank you."
+    },
+    {
+      "id": "CF_R11",
+      "scene": "Confrontation",
+      "character": "Riddler",
+      "expression": "Smirk",
+      "gesture": "Restrained",
+      "pauseAfter": 1.6,
+      "text": "I have no voice, yet every street obeys me. I have no eyes, yet I watch every light turn red. You have already stood inside me once. Where am I?"
+    },
+    {
+      "id": "CF_D06",
+      "scene": "Confrontation",
+      "character": "Detective",
+      "expression": "Determined",
+      "gesture": "None",
+      "pauseAfter": 0.4,
+      "text": "The traffic control room."
+    },
+    {
+      "id": "FN_R01",
+      "scene": "Finale",
+      "character": "Riddler",
+      "expression": "Smirk",
+      "gesture": "None",
+      "pauseAfter": 0.3,
+      "text": "Ten minutes, Detective. Every three seconds, another piece of this city pays for its silence. Ride."
+    },
+    {
+      "id": "FN_R02",
+      "scene": "Finale",
+      "character": "Riddler",
+      "expression": "Smirk",
+      "gesture": "None",
+      "pauseAfter": 0.3,
+      "text": "Tick, tock, Detective. The city is counting with me."
+    },
+    {
+      "id": "FN_R03",
+      "scene": "Finale",
+      "character": "Riddler",
+      "expression": "Manic",
+      "gesture": "None",
+      "pauseAfter": 0.3,
+      "text": "Faster, Detective! Karachi can't hold its breath forever!"
+    },
+    {
+      "id": "FN_D01",
+      "scene": "Finale",
+      "character": "Detective",
+      "expression": "Determined",
+      "gesture": "None",
+      "pauseAfter": 0.4,
+      "text": "Three locks. Ten minutes. Come on."
+    },
+    {
+      "id": "FN_D02",
+      "scene": "Finale",
+      "character": "Detective",
+      "expression": "Grief",
+      "gesture": "None",
+      "pauseAfter": 1.2,
+      "text": "It's over, Hania. I kept my promise."
+    },
+    {
+      "id": "FN_R04",
+      "scene": "Finale",
+      "character": "Riddler",
+      "expression": "Grief",
+      "gesture": "Restrained",
+      "pauseAfter": 0.6,
+      "text": "No... no, no, no. It can't be. It can't be!"
+    },
+    {
+      "id": "FN_O01",
+      "scene": "Finale",
+      "character": "PoliceOfficer",
+      "expression": "Angry",
+      "gesture": "None",
+      "pauseAfter": 0.6,
+      "text": "Move. You'll have all the time in the world for riddles in here."
+    },
+    {
+      "id": "FN_O02",
+      "scene": "Finale",
+      "character": "PoliceOfficer",
+      "expression": "Neutral",
+      "gesture": "Explain",
+      "pauseAfter": 0.8,
+      "text": "Karachi! This is the man who brought you through the night!"
+    },
+    {
+      "id": "FN_D03",
+      "scene": "Finale",
+      "character": "Detective",
+      "expression": "Neutral",
+      "gesture": "None",
+      "pauseAfter": 0.9,
+      "text": "It's over. Your game is finished."
+    },
+    {
+      "id": "FN_R05",
+      "scene": "Finale",
+      "character": "Riddler",
+      "expression": "Sad",
+      "gesture": "None",
+      "pauseAfter": 1.0,
+      "text": "I lost, Detective. But he won't."
+    },
+    {
+      "id": "FN_D04",
+      "scene": "Finale",
+      "character": "Detective",
+      "expression": "Shocked",
+      "gesture": "None",
+      "pauseAfter": 0.6,
+      "text": "Who?"
+    },
+    {
+      "id": "FN_R06",
+      "scene": "Finale",
+      "character": "Riddler",
+      "expression": "Smirk",
+      "gesture": "None",
+      "pauseAfter": 1.6,
+      "text": "I've freed a maniac."
+    },
+    {
+      "id": "FN_H01",
+      "scene": "Finale",
+      "character": "Hania",
+      "expression": "Neutral",
+      "gesture": "None",
+      "pauseAfter": 0.6,
+      "text": "I love you, Dad."
+    },
+    {
+      "id": "FN_D05",
+      "scene": "Finale",
+      "character": "Detective",
+      "expression": "Grief",
+      "gesture": "HeadDown",
+      "pauseAfter": 0.8,
+      "text": "Hania... I'm sorry."
+    },
+    {
+      "id": "FN_O03",
+      "scene": "Finale",
+      "character": "PoliceOfficer",
+      "expression": "Shocked",
+      "gesture": "None",
+      "pauseAfter": 0.6,
+      "text": "God forgive us..."
+    },
+    {
+      "id": "FN_R07",
+      "scene": "Finale",
+      "character": "Riddler",
+      "expression": "Manic",
+      "gesture": "Laugh",
+      "pauseAfter": 0.2,
+      "text": "Ali! Look, Ali! We won! We won! Ha ha ha ha!"
+    },
+    {
+      "id": "JK_W03",
+      "scene": "JokerEnding",
+      "character": "FemaleOfficer",
+      "expression": "Neutral",
+      "gesture": "None",
+      "pauseAfter": 0.8,
+      "text": "We've heard a lot about your antics, Detective."
+    },
+    {
+      "id": "JK_D03",
+      "scene": "JokerEnding",
+      "character": "Detective",
+      "expression": "Tired",
+      "gesture": "None",
+      "pauseAfter": 0.9,
+      "text": "I'm sure none of it was good."
+    },
+    {
+      "id": "JK_W04",
+      "scene": "JokerEnding",
+      "character": "FemaleOfficer",
+      "expression": "Neutral",
+      "gesture": "Explain",
+      "pauseAfter": 0.6,
+      "text": "You broke into a sealed evidence room. You went through the city's traffic grid without a warrant. You walked onto that rooftop alone, against direct orders."
+    },
+    {
+      "id": "JK_W05",
+      "scene": "JokerEnding",
+      "character": "FemaleOfficer",
+      "expression": "Smirk",
+      "gesture": "None",
+      "pauseAfter": 0.9,
+      "text": "Half of headquarters wants your badge. The other half wants to buy you dinner."
+    },
+    {
+      "id": "JK_D04",
+      "scene": "JokerEnding",
+      "character": "Detective",
+      "expression": "Neutral",
+      "gesture": "None",
+      "pauseAfter": 0.8,
+      "text": "And which half are you, Director?"
+    },
+    {
+      "id": "JK_W06",
+      "scene": "JokerEnding",
+      "character": "FemaleOfficer",
+      "expression": "Neutral",
+      "gesture": "None",
+      "pauseAfter": 0.9,
+      "text": "The half that read your file. Twenty riddles in four nights. Nobody else in this building could have done that."
+    },
+    {
+      "id": "JK_D05",
+      "scene": "JokerEnding",
+      "character": "Detective",
+      "expression": "Determined",
+      "gesture": "None",
+      "pauseAfter": 1.0,
+      "text": "I didn't do it for this building."
+    },
+    {
+      "id": "JK_W07",
+      "scene": "JokerEnding",
+      "character": "FemaleOfficer",
+      "expression": "Sad",
+      "gesture": "None",
+      "pauseAfter": 1.2,
+      "text": "I know. You did it for Hania."
+    },
+    {
+      "id": "JK_D06",
+      "scene": "JokerEnding",
+      "character": "Detective",
+      "expression": "Grief",
+      "gesture": "HeadDown",
+      "pauseAfter": 1.4,
+      "text": "She would have been nine this year."
+    },
+    {
+      "id": "JK_W08",
+      "scene": "JokerEnding",
+      "character": "FemaleOfficer",
+      "expression": "Sad",
+      "gesture": "None",
+      "pauseAfter": 1.0,
+      "text": "I'm sorry. The Riddler's game is over. But this city never stops asking questions."
+    },
+    {
+      "id": "JK_D07",
+      "scene": "JokerEnding",
+      "character": "Detective",
+      "expression": "Neutral",
+      "gesture": "None",
+      "pauseAfter": 0.9,
+      "text": "Then why am I here?"
+    },
+    {
+      "id": "JK_W09",
+      "scene": "JokerEnding",
+      "character": "FemaleOfficer",
+      "expression": "Tired",
+      "gesture": "None",
+      "pauseAfter": 1.2,
+      "text": "Because last night, somebody left something in my bag. And I can't explain it."
+    },
+    {
+      "id": "JK_W01",
+      "scene": "JokerEnding",
+      "character": "FemaleOfficer",
+      "expression": "Neutral",
+      "gesture": "None",
+      "pauseAfter": 1.0,
+      "text": "Someone like you is moving around this city. Wherever he goes, he leaves something behind."
+    },
+    {
+      "id": "JK_X01",
+      "scene": "JokerEnding",
+      "character": "Joker",
+      "expression": "Neutral",
+      "gesture": "None",
+      "pauseAfter": 0.5,
+      "text": "Heh heh heh... ha ha ha ha ha... ha ha ha."
+    },
+    {
+      "id": "JK_D01",
+      "scene": "JokerEnding",
+      "character": "Detective",
+      "expression": "Determined",
+      "gesture": "None",
+      "pauseAfter": 1.2,
+      "text": "I'll deal with him too."
+    },
+    {
+      "id": "JK_W02",
+      "scene": "JokerEnding",
+      "character": "FemaleOfficer",
+      "expression": "Sad",
+      "gesture": "None",
+      "pauseAfter": 0.9,
+      "text": "I never said thank you."
+    },
+    {
+      "id": "JK_D02",
+      "scene": "JokerEnding",
+      "character": "Detective",
+      "expression": "Neutral",
+      "gesture": "None",
+      "pauseAfter": 1.0,
+      "text": "And you will never have to."
+    },
+    {
+      "id": "VN_W01",
+      "scene": "Investigation",
+      "character": "Shopkeeper",
+      "expression": "Shocked",
+      "gesture": "Explain",
+      "pauseAfter": 0.3,
+      "text": "Detective sahib? A man in a mask came in tonight. He said a detective would come asking, and that I should wait for you."
+    },
+    {
+      "id": "VN_W02",
+      "scene": "Investigation",
+      "character": "Shopkeeper",
+      "expression": "Neutral",
+      "gesture": "Explain",
+      "pauseAfter": 0.3,
+      "text": "He paid me to keep this for you, Detective sahib. He wrote all over the envelope. He said you would come before midnight."
+    },
+    {
+      "id": "VN_W03",
+      "scene": "Investigation",
+      "character": "Shopkeeper",
+      "expression": "Shocked",
+      "gesture": "Explain",
+      "pauseAfter": 0.3,
+      "text": "Detective! Thank God. Someone painted a question mark on our shutter, and he left this envelope with your name on it."
+    },
+    {
+      "id": "VN_W04",
+      "scene": "Investigation",
+      "character": "Shopkeeper",
+      "expression": "Sad",
+      "gesture": "Explain",
+      "pauseAfter": 0.3,
+      "text": "No, sahib. He wore a mask. A green coat, covered in question marks."
+    },
+    {
+      "id": "VN_F01",
+      "scene": "Investigation",
+      "character": "ShopkeeperF",
+      "expression": "Shocked",
+      "gesture": "Explain",
+      "pauseAfter": 0.3,
+      "text": "Are you the detective? A man came in wearing a mask. He said you would come asking for him."
+    },
+    {
+      "id": "VN_F02",
+      "scene": "Investigation",
+      "character": "ShopkeeperF",
+      "expression": "Neutral",
+      "gesture": "Explain",
+      "pauseAfter": 0.3,
+      "text": "He left this for you, Detective sahib. He wrote all over the envelope. He said you would understand."
+    },
+    {
+      "id": "VN_F03",
+      "scene": "Investigation",
+      "character": "ShopkeeperF",
+      "expression": "Sad",
+      "gesture": "Explain",
+      "pauseAfter": 0.3,
+      "text": "No face. Only a mask, and a green coat with question marks all over it."
+    },
+    {
+      "id": "VN_D01",
+      "scene": "Investigation",
+      "character": "Detective",
+      "expression": "Determined",
+      "gesture": "None",
+      "pauseAfter": 0.3,
+      "text": "Did you see his face?"
+    },
+    {
+      "id": "VN_D02",
+      "scene": "Investigation",
+      "character": "Detective",
+      "expression": "Neutral",
+      "gesture": "None",
+      "pauseAfter": 0.3,
+      "text": "Thank you. Lock up early tonight."
+    },
+    {
+      "id": "VN_D03",
+      "scene": "Investigation",
+      "character": "Detective",
+      "expression": "Determined",
+      "gesture": "None",
+      "pauseAfter": 0.3,
+      "text": "Let's see what you want this time."
+    },
+    {
+      "id": "VN_D04",
+      "scene": "Investigation",
+      "character": "Detective",
+      "expression": "Determined",
+      "gesture": "None",
+      "pauseAfter": 0.3,
+      "text": "Tell me everything. Every word matters."
+    },
+    {
+      "id": "VN_P01",
+      "scene": "Investigation",
+      "character": "Witness",
+      "expression": "Sad",
+      "gesture": "Explain",
+      "pauseAfter": 0.3,
+      "text": "Yes, I'm the one you're looking for. A masked man paid me to give you this, and to tell you something."
+    },
+    {
+      "id": "VN_P02",
+      "scene": "Investigation",
+      "character": "Witness",
+      "expression": "Neutral",
+      "gesture": "Explain",
+      "pauseAfter": 0.3,
+      "text": "He made me learn it by heart. I wrote it all down for you."
+    },
+    {
+      "id": "VN_P03",
+      "scene": "Investigation",
+      "character": "WitnessF",
+      "expression": "Sad",
+      "gesture": "Explain",
+      "pauseAfter": 0.3,
+      "text": "You found me. He said you would. He paid me to give you this, and to tell you something."
+    },
+    {
+      "id": "VN_P04",
+      "scene": "Investigation",
+      "character": "WitnessF",
+      "expression": "Neutral",
+      "gesture": "Explain",
+      "pauseAfter": 0.3,
+      "text": "He made me repeat it until I knew every word. Here, I wrote it down."
+    },
+    {
+      "id": "VN_WW01",
+      "scene": "Investigation",
+      "character": "Shopkeeper",
+      "expression": "Shocked",
+      "gesture": "Point",
+      "pauseAfter": 0.3,
+      "text": "Detective sahib, come and see. A man in a mask walked in, sprayed this across our wall, and walked out again."
+    },
+    {
+      "id": "VN_FW01",
+      "scene": "Investigation",
+      "character": "ShopkeeperF",
+      "expression": "Shocked",
+      "gesture": "Point",
+      "pauseAfter": 0.3,
+      "text": "Detective sahib, look at our wall. A masked man painted all of this in two minutes, and then he was gone."
+    },
+    {
+      "id": "VN_D05",
+      "scene": "Investigation",
+      "character": "Detective",
+      "expression": "Determined",
+      "gesture": "None",
+      "pauseAfter": 0.3,
+      "text": "Green paint and a question mark. Nobody cleans this wall until my team has photographed it."
+    },
+    {
+      "id": "VN_WB01",
+      "scene": "Investigation",
+      "character": "Shopkeeper",
+      "expression": "Shocked",
+      "gesture": "Point",
+      "pauseAfter": 0.3,
+      "text": "Detective sahib, thank God. A man is lying outside our shop. He isn't moving... and there's a letter in his hand."
+    },
+    {
+      "id": "VN_FB01",
+      "scene": "Investigation",
+      "character": "ShopkeeperF",
+      "expression": "Shocked",
+      "gesture": "Point",
+      "pauseAfter": 0.3,
+      "text": "Detective sahib, please, come quickly. A man is lying outside our shop. He isn't breathing, and he's holding a letter."
+    },
+    {
+      "id": "VN_D06",
+      "scene": "Investigation",
+      "character": "Detective",
+      "expression": "Grief",
+      "gesture": "PalmOut",
+      "pauseAfter": 0.3,
+      "text": "Call an ambulance. And keep everyone back from him."
+    },
+    {
+      "id": "VN_D07",
+      "scene": "Investigation",
+      "character": "Detective",
+      "expression": "Rage",
+      "gesture": "None",
+      "pauseAfter": 0.3,
+      "text": "Another life, just to hand me a riddle. You'll pay for this one too."
+    },
+    {
+      "id": "VN_WI01",
+      "scene": "Investigation",
+      "character": "Shopkeeper",
+      "expression": "Shocked",
+      "gesture": "Explain",
+      "pauseAfter": 0.3,
+      "text": "Detective sahib, a masked man rented our storeroom upstairs for one night. Now the door is open and he is gone. He left something up there for you."
+    },
+    {
+      "id": "VN_FI01",
+      "scene": "Investigation",
+      "character": "ShopkeeperF",
+      "expression": "Shocked",
+      "gesture": "Explain",
+      "pauseAfter": 0.3,
+      "text": "Detective sahib, a masked man paid for our storeroom upstairs. Now the door is open and he is gone. He left something up there for you."
+    },
+    {
+      "id": "VN_D08",
+      "scene": "Investigation",
+      "character": "Detective",
+      "expression": "Determined",
+      "gesture": "None",
+      "pauseAfter": 0.3,
+      "text": "Show me."
+    },
+    {
+      "id": "VN_D09",
+      "scene": "Investigation",
+      "character": "Detective",
+      "expression": "Determined",
+      "gesture": "None",
+      "pauseAfter": 0.3,
+      "text": "He was here. Not long ago."
+    },
+    {
+      "id": "VN_WR01",
+      "scene": "Investigation",
+      "character": "Shopkeeper",
+      "expression": "Sad",
+      "gesture": "Explain",
+      "pauseAfter": 0.3,
+      "text": "Rehan Siddiqui? He rented the room upstairs for two years. Quiet man. Always building something."
+    },
+    {
+      "id": "VN_WR02",
+      "scene": "Investigation",
+      "character": "Shopkeeper",
+      "expression": "Sad",
+      "gesture": "Explain",
+      "pauseAfter": 0.3,
+      "text": "He left an hour ago, sahib. He said a detective would come asking for him by name."
+    },
+    {
+      "id": "VN_FR01",
+      "scene": "Investigation",
+      "character": "ShopkeeperF",
+      "expression": "Sad",
+      "gesture": "Explain",
+      "pauseAfter": 0.3,
+      "text": "Rehan Siddiqui? He rented the room upstairs for two years. A quiet man. Always building something."
+    },
+    {
+      "id": "VN_FR02",
+      "scene": "Investigation",
+      "character": "ShopkeeperF",
+      "expression": "Sad",
+      "gesture": "Explain",
+      "pauseAfter": 0.3,
+      "text": "He left an hour ago. He said a detective would come asking for him by name."
+    },
+    {
+      "id": "PH_D01",
+      "scene": "PhoneCall",
+      "character": "Detective",
+      "expression": "Determined",
+      "gesture": "None",
+      "pauseAfter": 0.4,
+      "text": "Bilal, it's me. I've got him. Universal Heights, Gulistan-e-Johar. He's waiting on the roof."
+    },
+    {
+      "id": "PH_O01",
+      "scene": "PhoneCall",
+      "character": "PoliceOfficer",
+      "expression": "Shocked",
+      "gesture": "None",
+      "pauseAfter": 0.3,
+      "text": "Universal Heights? Sir, I'm ten minutes from Johar Chowrangi."
+    },
+    {
+      "id": "PH_D02",
+      "scene": "PhoneCall",
+      "character": "Detective",
+      "expression": "Rage",
+      "gesture": "None",
+      "pauseAfter": 0.3,
+      "text": "Make it five. Seal the stairwell. Nobody leaves that roof until I get there."
+    },
+    {
+      "id": "PH_O02",
+      "scene": "PhoneCall",
+      "character": "PoliceOfficer",
+      "expression": "Determined",
+      "gesture": "None",
+      "pauseAfter": 0.3,
+      "text": "Understood, sir. We're moving. Sirens on!"
+    },
+    {
+      "id": "PH_O03",
+      "scene": "PhoneCall",
+      "character": "PoliceOfficer",
+      "expression": "Angry",
+      "gesture": "Point",
+      "pauseAfter": 0.3,
+      "text": "Two men on the stairs! The rest of you, with me. Go, go, go!"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+<!-- GameObject.CreatePrimitive adds these colliders natively, with no reference in the game's code,
+     so the web build would strip them ("class 'CapsuleCollider' doesn't exist"). Keep them. -->
+<linker>
+  <assembly fullname="UnityEngine.PhysicsModule">
+    <type fullname="UnityEngine.CapsuleCollider" preserve="all"/>
+    <type fullname="UnityEngine.SphereCollider" preserve="all"/>
+    <type fullname="UnityEngine.BoxCollider" preserve="all"/>
+    <type fullname="UnityEngine.MeshCollider" preserve="all"/>
+  </assembly>
+</linker>

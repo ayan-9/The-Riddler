@@ -136,3 +136,8 @@ crashlytics-build.properties
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# The Riddler: release builds are published separately (GitHub Pages / Releases)
+/[Bb]uilds/
+# The teaser video is over GitHub's 100 MB file limit
+/Trailer/*.mp4
