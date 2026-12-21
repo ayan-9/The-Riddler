@@ -50,7 +50,10 @@ namespace Riddler.Characters
         void Awake()
         {
             rig = GetComponent<HumanoidRig>();
+            // every speaking character gets lip sync: shop workers, witnesses and drop victims were built
+            // without one, so their mouths stayed shut while their voice played
             lip = GetComponent<LipSync>();
+            if (!lip && rig) lip = gameObject.AddComponent<LipSync>();
             blinkTimer = Random.Range(1f, 4f);
             idleT = Random.Range(0f, 10f);
         }
